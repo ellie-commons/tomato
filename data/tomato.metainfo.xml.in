@@ -33,9 +33,9 @@
     <binary>io.github.ellie_commons.tomato</binary>
   </provides>
 
-  <url type="homepage">https://github.com/ellie-commons/tomato/tomato</url>
-  <url type="bugtracker">https://github.com/ellie-commons/tomato/tomato/issues</url>
-  <url type="help">https://github.com/ellie-commons/tomato/tomato/issues</url>
+  <url type="homepage">https://github.com/ellie-commons/tomato</url>
+  <url type="bugtracker">https://github.com/ellie-commons/tomato/issues</url>
+  <url type="help">https://github.com/ellie-commons/tomato/issues</url>
 
   <branding>
     <color type="primary" scheme_preference="light">#ff8c82</color>
